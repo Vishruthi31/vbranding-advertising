@@ -1,2 +1,0 @@
-# vbranding-advertising
-myapp
